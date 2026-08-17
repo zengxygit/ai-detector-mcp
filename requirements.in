@@ -1,0 +1,29 @@
+# Direct dependencies for ai-detector-mcp
+#
+# This file is the human-maintained source of truth.
+# The pinned `requirements.txt` should be kept in sync with this file.
+#
+# To regenerate requirements.txt with full transitive resolution and hashes,
+# run from a Python 3.11 environment (matching the Dockerfile):
+#
+#   pip install pip-tools
+#   pip-compile --generate-hashes requirements.in
+#
+# NOTE: The Dockerfile targets Python 3.11. Some older pins below no longer
+# publish wheels for Python >=3.12, so pip-compile must be run on 3.11.
+
+mcp==0.9.1
+fastapi==0.108.0
+uvicorn[standard]==0.24.0
+pydantic==2.5.0
+httpx==0.25.0
+click==8.1.7
+torch==2.1.0
+torchvision==0.16.0
+pillow==10.1.0
+numpy==1.24.3
+scipy==1.11.4
+librosa==0.10.0
+opencv-python==4.8.1.78
+transformers==4.35.0
+huggingface-hub==0.17.3
